@@ -1,0 +1,43 @@
+*{
+    box-sizing: border-box;
+}
+body{
+    width: 100%;
+    font-family:'sans serif', monospace, Courier;
+    margin: 0px;
+}
+.container{
+    margin: 0;
+}
+.common-form{
+display: flex;
+flex-direction: column;
+width: 300px;
+margin: auto;
+}
+.form-input{
+height: 35px;
+margin-bottom: 20px;
+border: 1px solid black;
+padding-left: 15px;
+}
+.form-button{
+height: 35px;
+border: 1px solid black;
+cursor: pointer;
+}
+.error-p{
+    color: red;
+}
+.message-p{
+    color: green;
+    text-align: center;
+}
+.carousel-caption{
+    background-color: black;
+    border-radius: 10px;
+}
+.carousel-control-next-icon, .carousel-control-prev-icon{
+    background-color: black;
+    border-radius: 5px;
+}

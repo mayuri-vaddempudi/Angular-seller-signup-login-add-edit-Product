@@ -1,0 +1,35 @@
+<nav class="nav">
+  <h1>E-Commers</h1>
+
+  <!-- Search -->
+  <div *ngIf="menuType === 'default'" class="nav-search">
+    <input type="text" (keyup)="searchProduct($event)" placeholder="Search Product" />
+    <button>Search</button>
+    <ul class="suggested-search">
+      <li *ngFor="let item of searchResult">
+        <a>{{ item.name }}</a>
+      </li>
+    </ul>
+  </div>
+
+  <!-- Menu -->
+  <div [ngSwitch]="menuType">
+    <!-- Default -->
+    <ul *ngSwitchCase="'default'">
+      <li><a routerLink="/seller-auth">Seller</a></li>
+      <li><a routerLink="/">Home</a></li>
+      <li><a href="#">Login</a></li>
+      <li><a href="#">Cart(0)</a></li>
+    </ul>
+
+    <!-- Seller -->
+    <ul *ngSwitchCase="'seller'">
+      <li><a routerLink="/seller-add-product">AddProduct</a></li>
+      <li><a routerLink="/seller-home">List</a></li>
+      <li><a (click)="logout()">LogOut</a></li>
+      <li>
+        <a>{{ sellerName | titlecase }}</a>
+      </li>
+    </ul>
+  </div>
+</nav>

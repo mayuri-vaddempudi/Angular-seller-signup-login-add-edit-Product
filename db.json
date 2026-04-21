@@ -1,0 +1,109 @@
+{
+  "sellers": [
+    {
+      "name": "Mayuri",
+      "email": "mayuri@gmail.com",
+      "password": "123456",
+      "id": "XJ2rdqFMaWs"
+    },
+    {
+      "name": "Sudheer",
+      "email": "sudheer@gmail.com",
+      "password": "1369",
+      "id": "0PYY_qQT1bw"
+    },
+    {
+      "name": "Sriyansh Yedlapalli",
+      "password": "8765e",
+      "email": "sriyans@gmail.com",
+      "id": "97GPu9hKQnI"
+    },
+    {
+      "name": "deva",
+      "password": "9875",
+      "email": "deva@gmail.com",
+      "id": "fgOkLF9NVmA"
+    },
+    {
+      "name": "Mayuri vaddempudi",
+      "password": "lkjhgf",
+      "email": "Mayuri.vijaya@gmail.com",
+      "id": "3SKo3jpAf6k"
+    },
+    {
+      "name": "Mayuri vaddempudi",
+      "password": "lkjhgf",
+      "email": "Mayuri.vijaya@gmail.com",
+      "id": "TkHCf2s9azQ"
+    },
+    {
+      "name": "Mayuri vaddempudi",
+      "password": "lkjhgf",
+      "email": "Mayuri.vijaya@gmail.com",
+      "id": "SimC-UO4voo"
+    },
+    {
+      "name": "sunee",
+      "password": "sunee@gmail.com",
+      "email": "123456",
+      "id": "TVheDn_AlOg"
+    }
+  ],
+  "products": [
+    {
+      "name": "Mac Book Pro",
+      "price": "11112222",
+      "category": "Laptops",
+      "color": "black",
+      "description": "It's a apple laptop",
+      "image": "https://next-media.elkjop.com/image/dv_web_D18000127481720/761529/dbramante-island-macbook-pro-14-m3-promax-fodral-klar.jpg?w=1200&q=75",
+      "id": "krPigxO0mLA"
+    },
+    {
+      "name": "Apple Phone",
+      "price": "15999",
+      "category": "mobile",
+      "color": "red",
+      "description": "It's a apple 17 pro",
+      "image": "https://m.media-amazon.com/images/I/61Da45h7jCL._AC_SX679_.jpg",
+      "id": "-9-2g0pLJS0"
+    },
+    {
+      "name": "Samsung LED Tv",
+      "price": "10000",
+      "category": "Tv",
+      "color": "Black",
+      "description": "This a led tv 43 inches",
+      "image": "https://m.media-amazon.com/images/I/71QInekiGXL._AC_SX679_.jpg",
+      "id": "9pJi7WOvdDI"
+    },
+    {
+      "name": "ipad",
+      "price": "3000",
+      "category": "electronics",
+      "color": "white",
+      "description": "its a latest ipad",
+      "image": "https://media.power-cdn.net/images/h-aca4d430a35986a2d5ef976519424af5/products/4040611/4040611_2_1200x1200_t_g.webp",
+      "id": "4oOAd0jf29I"
+    },
+    {
+      "name": "coffee maker",
+      "price": "5000",
+      "category": "Home appliences",
+      "color": "black",
+      "description": "its good coffe maker for coffee lovers",
+      "image": "https://m.media-amazon.com/images/I/61wUUgUQYoL._AC_SX679_.jpg",
+      "id": "AoGFzt8HkaQ"
+    },
+    {
+      "name": "coffee maker",
+      "price": "5000",
+      "category": "Home appliences",
+      "color": "black",
+      "description": "its good coffe maker for coffee lovers",
+      "image": "https://m.media-amazon.com/images/I/61wUUgUQYoL._AC_SX679_.jpg",
+      "id": "Z6nAj8KNp4M"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
